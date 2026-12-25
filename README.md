@@ -41,13 +41,62 @@ None of this is magic, and other scripts aren't bad at their one job. Running fi
 
 **Want the verbose version of every tool? [Read the Glossary](GLOSSARY.md)** — all 96 explained, development-time notes, caveats, privacy, and support/affiliate disclosure.
 
-## Install — free, 30 seconds
+## Install — free, about 2 minutes, no coding
 
-1. Install **Tampermonkey** (Chrome / Edge / Brave / Opera / Firefox).
-2. Open **`manycam-mayhem.user.js`** from this repo / the Release and confirm install.
-3. Open Chaturbate, allow popups, right-click any thumbnail → **Add to MULTICAM VIEWER**.
+Never installed a userscript before? That's fine. Here's the whole thing in plain language.
 
-Extension instead? Grab `manycam-mayhem-extension.zip` from the Release, unzip, `chrome://extensions` → Developer mode → **Load unpacked**. Firefox build included.
+**What is this, exactly?** ManyCam Mayhem is a *userscript* — a small file (ending in `.user.js`) that changes how Chaturbate and the other supported sites look and work in your browser. A userscript can't run by itself. It needs a free browser add-on called **Tampermonkey** to run it, the same way a document needs an app to open it. So: install Tampermonkey once, then install ManyCam Mayhem into it. That's it. You never open, edit, or type any code.
+
+### Step 1 — Install Tampermonkey (free, one time)
+
+Click the link for your browser, then click the install button on that page (**Add to Chrome** / **Add to Firefox** / **Get**) and confirm if your browser asks:
+
+- **Chrome, Brave, Opera, Vivaldi:** [Tampermonkey on the Chrome Web Store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+- **Firefox:** [Tampermonkey on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/tampermonkey/)
+- **Edge:** [Tampermonkey on Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)
+- **Anything else:** [tampermonkey.net](https://www.tampermonkey.net/)
+
+When it's done, a small Tampermonkey icon appears near the top-right of your browser, next to the address bar. (If you don't see it, click the puzzle-piece icon up there and pin it.)
+
+**Chrome/Edge users, one extra switch:** newer Chrome and Edge won't let Tampermonkey run scripts until you allow it. Go to `chrome://extensions` (Edge: `edge://extensions`), find **Tampermonkey**, click **Details**, and turn on **Allow User Scripts**. If there's no such switch, turn on **Developer mode** on that same page instead. Firefox users: skip this, nothing extra needed.
+
+### Step 2 — Install ManyCam Mayhem
+
+1. Click this link: **[Install manycam-mayhem.user.js](https://raw.githubusercontent.com/STROKENET/manycam-mayhem/main/manycam-mayhem.user.js)**
+2. Tampermonkey will open its own install page showing the script's name and the sites it runs on. That's normal — it's Tampermonkey asking "are you sure?"
+3. Click the **Install** button on that page.
+4. Done. There's no app to open and nothing to launch. The script just sits in Tampermonkey and switches itself on whenever you visit a supported site.
+
+> If clicking the link only shows you a wall of code text instead of Tampermonkey's install page, Tampermonkey isn't installed or isn't enabled yet — redo Step 1, then click the link again.
+
+### Step 3 — Use it
+
+1. Go to [Chaturbate](https://chaturbate.com) (or any of the other 9 supported sites).
+2. If the page was already open, **refresh it** (F5, or Ctrl+R / Cmd+R). Scripts only load when a page loads.
+3. The first time, a short **FIRST LAUNCH TOUR** pops up and walks you through the main buttons. It only shows once.
+4. Right-click any performer's thumbnail → **Add to MULTICAM VIEWER** to start building your grid. The ✨ **Features** button opens every toggle.
+
+**Updating:** when a new version comes out, just click the install link in Step 2 again — Tampermonkey will offer to update/reinstall over the old one. Keep only one copy enabled (see troubleshooting).
+
+### Alternative: browser extension instead of Tampermonkey
+
+Prefer not to use Tampermonkey? There's a Chrome/Firefox extension build:
+
+1. Download **`manycam-mayhem-extension.zip`** from the [latest Release](https://github.com/STROKENET/manycam-mayhem/releases).
+2. **Unzip it** (right-click the file → Extract All on Windows, double-click on Mac). Remember which folder it unzipped into.
+3. In Chrome/Edge/Brave/Opera, go to `chrome://extensions`, turn on **Developer mode** (top-right), click **Load unpacked**, and select the unzipped folder.
+4. Firefox: go to `about:debugging` → **This Firefox** → **Load Temporary Add-on**, and pick the `manifest.firefox.json` file inside the unzipped folder. (Temporary means Firefox removes it when you close the browser — the Tampermonkey version above is the permanent option on Firefox.)
+5. Refresh Chaturbate. Same tour, same tools.
+
+Note: with the extension, your settings and queue are stored per-site instead of all in one place, so your MULTICAM VIEWER queue won't carry over between different camsites. Tampermonkey doesn't have that limit.
+
+### Troubleshooting
+
+- **Nothing changed on Chaturbate.** Refresh the page first. Still nothing? Click the Tampermonkey icon (top-right) — it should list ManyCam Mayhem as running on this page. If it doesn't: open Tampermonkey's **Dashboard** (click its icon → Dashboard) and make sure the toggle next to ManyCam Mayhem is **on**, and that Tampermonkey itself is enabled in your browser's extensions page. Chrome/Edge: also check the **Allow User Scripts** switch from Step 1.
+- **Weird double menus, doubled buttons, or glitches.** You probably have two copies installed, or an old version still enabled. Open Tampermonkey's Dashboard and **disable or delete every older copy** (anything named ManyCam Mayhem / Chaturbate Ultimate / older versions), leaving exactly one enabled. Then refresh.
+- **MULTICAM VIEWER window won't open.** Your browser's popup blocker stopped it. When you click to open it, watch the right end of the address bar for a "popup blocked" icon, click it, and choose **Always allow popups from this site**. Then click again.
+- **It worked yesterday, now it's gone.** Check the Tampermonkey Dashboard toggle didn't get switched off, and that a browser update didn't disable Tampermonkey. Re-clicking the Step 2 install link reinstalls/updates it safely — your settings and collections stay.
+- **Still stuck?** Disable other Chaturbate scripts/extensions temporarily and refresh — two scripts rewriting the same page is the most common cause of breakage. Then re-enable them one at a time to find the clash.
 
 ![MULTICAM VIEWER](images/multicam-viewer-ui.webp)
 
