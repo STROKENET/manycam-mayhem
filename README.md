@@ -17,6 +17,20 @@
 > - **Room page (6)** — chat spam shield, tip-menu parser, goal ring, bio cleanup, private price, room health.
 > - **Session & multicam viewer extras (4)** — session timer, bandwidth meter, snap presets, empty-state starter.
 
+## Before you install: how this stays free
+
+That's the pitch, and it's free — no paid tier, no account, nothing locked. So, up top where you can actually see it instead of buried at the bottom: the one way it pays for itself is the signup link below.
+
+Disclosure, plainly: it's an affiliate link. If you don't have a Chaturbate account yet and were making one anyway, signing up through it costs you nothing extra and pays me a commission. Already have an account? Then it does nothing for you — ignore it and skip to Install.
+
+[Create a free account](https://chaturbate.com/in/?tour=LQps&campaign=hXDFK&track=manycam-mayhem&room=unfortunatelydayruiner)
+
+And because we're being honest about the economics: performers are not pixels. They're people doing creative, physical, emotional labor in real time, inside a system that profits from the fetishization of exploitation and takes its cut first. I take a smaller cut for building tools around their work, and I know it. Tip performers directly, respect their rules and their no.
+
+18+ only. Not affiliated with any camsite. Bug or feature idea? Leave feedback.
+
+Anyway — the script itself:
+
 ## Yes, it's a lot. That's rather the point.
 
 Most scripts pick one job. This one looked at the whole evening and took notes: a self-healing **MULTICAM VIEWER**, **💦 IT'S GOING DOWN!** highlight notifications, recorder, DVR rewind, collections, discovery, chat tools, Pretty Mode, and a sidebar dock that covers no streams — **toggleable features**, **10 camsites**, userscript **and** extension. Free, no paid tier, no account.
@@ -94,7 +108,5 @@ Names only, grouped as in the searchable **✨ Features** panel. What each does,
 ## Install it. See what you stop opening.
 
 Free · by **STROKENET** · 18+ only · MIT · Not affiliated with any camsite.
-
-Support/affiliate disclosure and privacy: [Glossary](GLOSSARY.md#support-development).
 
 **Also searched as:** "Chaturbate multicam viewer" OR "Chaturbate multi-cam grid" AND (userscript OR Tampermonkey OR "Chrome extension" OR "Firefox extension"), "Chaturbate enhancer" OR "Chaturbate enhanced" OR "Chaturbate enhancer plus" OR "Chaturbate reloaded" OR "Chaturbate ultimate" alternative, cam site enhancer AND multicam viewer AND recorder, "highlight notifications" OR "highlight alerts" OR "it's going down" alerts, "stream recorder" OR "cam recorder" OR "record Chaturbate" AND "DVR rewind" OR timeshift OR "rewind live stream", "dark mode" OR "pretty mode" AND "ad cleanup" OR "ad remover" OR "clean interface", "video zoom" OR "zoom lens" AND "voice boost" OR "audio boost" OR "music lowering", collections OR "saved layouts" OR "session restore" AND "watchdog auto-revive" OR "auto reconnect" OR "stream watchdog", "hover preview" OR "live thumbnail preview" AND "force highest resolution" OR "force HD", for Chaturbate AND Stripchat OR BongaCams OR CamSoda OR MyFreeCams OR LiveJasmin OR xHamsterLive OR Streamate OR Flirt4Free OR ImLive — a multicam viewer for top camsites and adult content site power user tools with toggleable features.
