@@ -1,6 +1,6 @@
 # 💦 ManyCam Mayhem 💦 — by STROKENET
 
-> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, toggleable features.**
+> **Chaturbate + top camsites, more efficient — multicam viewer, highlight notifications, recorder, DVR rewind, toggleable features.**
 >
 > **The 96, by category:**
 > - **Stream intelligence (9)** — auto-revive, dead-air + idle recycling, highlight alerts, latency badges, bandwidth governor, auto-quality, duplicate + co-stream detection.
