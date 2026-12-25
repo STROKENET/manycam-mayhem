@@ -1,6 +1,6 @@
 # 💦 ManyCam Mayhem 💦 — by STROKENET
 
-<img src="images/logo.png" alt="ManyCam Mayhem logo" width="50%">
+<img src="images/logo.png" alt="ManyCam Mayhem logo" width="25%">
 
 > **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, 96 toggleable features.**
 >
