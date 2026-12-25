@@ -31,7 +31,9 @@ And because we're being honest about the economics: performers are not pixels. T
 
 Anyway — the script itself:
 
-## Yes, it's a lot. That's rather the point.
+## For YOU, the power gooners — err, users.
+
+Yes, it's a lot. That's rather the point.
 
 Most scripts pick one job. This one looked at the whole evening and took notes: a self-healing **MULTICAM VIEWER**, **💦 IT'S GOING DOWN!** highlight notifications, recorder, DVR rewind, collections, discovery, chat tools, Pretty Mode, and a sidebar dock that covers no streams — **toggleable features**, **10 camsites**, userscript **and** extension. Free, no paid tier, no account.
 
