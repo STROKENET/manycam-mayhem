@@ -5,20 +5,20 @@ Verbose reference for every tool. Succinct front page: [README](README.md).
 ![ManyCam Mayhem logo](images/logo.png)
 
 
-> **Chaturbate + top camsites for power users. MULTICAM VIEWER, HIGHLIGHT NOTIFICATIONS, RECORDER, DVR REWIND, 96 TOGGLEABLE FEATURES.**
+> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, 96 toggleable features.**
 >
 > **The 96, by category:**
-> - **STREAM INTELLIGENCE (9)** — AUTO-REVIVE, DEAD-AIR + IDLE RECYCLING, HIGHLIGHT ALERTS, LATENCY BADGES, BANDWIDTH GOVERNOR, AUTO-QUALITY, DUPLICATE + CO-STREAM DETECTION.
-> - **LAYOUT & VIEWING (12)** — FOCUS MODE, SAVED LAYOUTS, PIP, KEYBOARD DIRECTOR, HOVER AUDIO, BLUR, AMBIENT GLOW, ZOOM LENS, SLOW-MO, SESSION RESTORE, STEALTH, PANIC KEY.
-> - **DISCOVERY (9)** — FILL-BY-TAG, NEW-FACE FILTER, SCHEDULE MEMORY, CROSS-REFERENCE, RISING RADAR, FOLLOW SUGGESTIONS, PRUNE, CHAT KEYWORDS, TIP-GOAL BADGE.
-> - **RECORDING (4)** — SCHEDULED RECORD, CLIP STITCHER, SCREENSHOT BURST, HIGHLIGHT EXPORT.
-> - **AUDIO/CHAT/CAPTIONS (4)** — AUDIO MIXER, SPEECH CAPTIONS, CHAT TICKER, TOKEN TRACKER.
-> - **POWER USER (7)** — HOTKEY MACROS, EXPORT/IMPORT, STATS, PHONE REMOTE, OBS BRIDGE, MULTI-ANGLE SYNC, BROWSER NOTIFICATIONS.
-> - **COMPETITOR CATCH-UP (14)** — NOTES, BLOCKLIST, HOVER PREVIEW, SNAPSHOT, SPEED, CHAT TRANSLATION, DVR REWIND, SEGMENTED RECORD, CARD SIZE/SORT, INFO BADGES, FULL-PAGE VIDEO, BIO PEEK, OTHER-SITE LINKS, CDN BADGE.
-> - **GUI & THEME (17)** — DENSITY, THEATER, STICKY MINI-PLAYER, FULL-WIDTH, FONT SCALE, ACCENT, CARD PILLS, SKELETON, FOCUS RING, CHAT COLORS, REDUCED CLUTTER, CURSORS, UI SOUNDS, TRANSITIONS, SIDEBAR TOOLS, PERSONALIZED TAGS, TOUR.
-> - **NAVIGATION & DISCOVERY (10)** — INFINITE SCROLL, STICKY FILTERS, SORT, SEEN DIMMING, WATCHLIST ROW, RECENTLY-OFFLINE, COMMAND PALETTE, GLOBAL HOTKEYS, ROOM SURF, UPDATE CHECKER.
-> - **ROOM PAGE (6)** — CHAT SPAM SHIELD, TIP-MENU PARSER, GOAL RING, BIO CLEANUP, PRIVATE PRICE, ROOM HEALTH.
-> - **SESSION & MULTICAM VIEWER EXTRAS (4)** — SESSION TIMER, BANDWIDTH METER, SNAP PRESETS, EMPTY-STATE STARTER.
+> - **Stream intelligence (9)** — auto-revive, dead-air + idle recycling, highlight alerts, latency badges, bandwidth governor, auto-quality, duplicate + co-stream detection.
+> - **Layout & viewing (12)** — focus mode, saved layouts, PiP, keyboard director, hover audio, blur, ambient glow, zoom lens, slow-mo, session restore, stealth, panic key.
+> - **Discovery (9)** — fill-by-tag, new-face filter, schedule memory, cross-reference, rising radar, follow suggestions, prune, chat keywords, tip-goal badge.
+> - **Recording (4)** — scheduled record, clip stitcher, screenshot burst, highlight export.
+> - **Audio/chat/captions (4)** — audio mixer, speech captions, chat ticker, token tracker.
+> - **Power user (7)** — hotkey macros, export/import, stats, phone remote, OBS bridge, multi-angle sync, browser notifications.
+> - **Competitor catch-up (14)** — notes, blocklist, hover preview, snapshot, speed, chat translation, DVR rewind, segmented record, card size/sort, info badges, full-page video, bio peek, other-site links, CDN badge.
+> - **GUI & theme (17)** — density, theater, sticky mini-player, full-width, font scale, accent, card pills, skeleton, focus ring, chat colors, reduced clutter, cursors, UI sounds, transitions, sidebar tools, personalized tags, tour.
+> - **Navigation & discovery (10)** — infinite scroll, sticky filters, sort, seen dimming, watchlist row, recently-offline, command palette, global hotkeys, room surf, update checker.
+> - **Room page (6)** — chat spam shield, tip-menu parser, goal ring, bio cleanup, private price, room health.
+> - **Session & multicam viewer extras (4)** — session timer, bandwidth meter, snap presets, empty-state starter.
 
 ## Yes, it's a lot. That's rather the point.
 
@@ -28,7 +28,7 @@ You are here to watch cams and jack off more efficiently. ManyCam Mayhem is what
 
 None of this is magic, and the other scripts aren't bad at their one job — a grid here, a recorder there, a dark theme somewhere else. The problem is running five of them at once: they fight over the page, none of them know the others exist, and the grid still buffers itself to death in two minutes because keeping streams alive was nobody's job. Here it is somebody's job. One install, one settings panel, everything aware of everything else. That's the pitch. It's not subtle, but it is specific — the table below is the whole argument.
 
-> **⬇ INSTALL IT NOW — FREE, 30 SECONDS**
+> **⬇ Install it now — free, 30 seconds**
 > 1. Install **Tampermonkey** (Chrome / Edge / Brave / Opera / Firefox).
 > 2. Open **`manycam-mayhem.user.js`** from this repo / the Release and confirm install.
 > 3. Open Chaturbate, allow popups, right-click any thumbnail → **Add to MULTICAM VIEWER**. Done. You're in the grid.
@@ -64,7 +64,7 @@ That's the honest shape of it: not one clever weekend, but a long accumulation o
 - Open the **MULTICAM VIEWER**: a permanent popup grid, player-only slots, **no black bars**, drag-resize, drag-reorder, per-slot mute/max/record/remove, additions past your limit append and scroll.
 - Streams **heal themselves**: paused resumes, buffering gets a fresh URL, behind-live jumps to the edge, silent staggered refresh like the main player. **No click-to-pause trap.**
 - Players push to **highest resolution**, zoom is Ctrl+wheel / `+` / `-` / `0`, voice boost lifts her over the music.
-- A 4-step **FIRST LAUNCH TOUR** spotlights everything once, then never nags you again.
+- A 4-step **first launch tour** spotlights everything once, then never nags you again.
 
 ### Before / after
 
@@ -104,7 +104,7 @@ Honest caveats, because we'd rather you hear them from us: Chaturbate is the dee
 
 **Free. 30 seconds. Fully reversible.** Only 6 safe features default ON; 32 obtrusive ones are badged ⚠ and stay OFF until you opt in. Don't like a behavior? Toggle it off — off means its timers and scrapers do not run. Don't like Pretty Mode? One toggle back to stock. Uninstall leaves the site exactly as it was; your settings/queue/collections live locally in your browser, nothing uploads.
 
-> **⬇ ENOUGH READING** — Tampermonkey → `manycam-mayhem.user.js` → right-click a thumbnail → **Add to MULTICAM VIEWER**. Or the extension zip from the Release: unzip → Load unpacked. Thirty seconds, and the fourteen-tab routine becomes a choice instead of a habit.
+> **⬇ Enough reading** — Tampermonkey → `manycam-mayhem.user.js` → right-click a thumbnail → **Add to MULTICAM VIEWER**. Or the extension zip from the Release: unzip → Load unpacked. Thirty seconds, and the fourteen-tab routine becomes a choice instead of a habit.
 
 ## Core tools (always available, no toggle hunting)
 
@@ -120,7 +120,7 @@ Honest caveats, because we'd rather you hear them from us: Chaturbate is the dee
 - **Pretty Mode** — A full sweeping theme: off-white page, bold usernames, gradient sticky title bar **“💦 ManyCam Mayhem 💦 — by STROKENET”**, rounded cards, pill tags, cleaned chat/modals/scrollbars. One toggle back to stock. ⏱ *Reskinned, re-coloured, and re-argued over more evenings than a theme should need. Off-white won.*
 - **Sidebar tools dock** — Tools live in the right-hand tags-section void instead of covering streams. The tags rail is replaced by the dock, with a scrollable **tags dropdown + search** near the top, grouped **★ For you** (suggested-account tags, highlighted) → Discover categories → All A–Z. One click restores the original tags section. ⏱ *Several rebuilds to live in the tags void without ever covering a stream.*
 - **Right-click menu + tiny overlay** — Every action (add, record, buffer, notes, block, Google username, features, Pretty Mode) is on right-click, mirrored by a small overlay bar/dock so nothing big sits on top of a stream.
-- **First-launch tour** — On first launch only, the page dims and spotlights each element in turn, labeled **FIRST LAUNCH TOUR 1/4** … 4/4, with a curt heading and explanation per step. Replayable from ✨ Features. ⏱ *Four steps; embarrassingly many evenings. Spotlight positioning is a liar.*
+- **First-launch tour** — On first launch only, the page dims and spotlights each element in turn, labeled **first launch tour 1/4** … 4/4, with a curt heading and explanation per step. Replayable from ✨ Features. ⏱ *Four steps; embarrassingly many evenings. Spotlight positioning is a liar.*
 - **Top-10 camsites** — Chaturbate first and deepest (direct HLS, watchdog, highlights, hover preview, bio/tip-goal parsing), plus Stripchat, BongaCams, CamSoda, MyFreeCams, LiveJasmin, xHamsterLive, Streamate, Flirt4Free, and ImLive. Queues/collections/notes are namespaced per site. Signed/WebRTC/DRM streams on other sites may honestly report “stream not found” instead of faking it. ⏱ *Nine extra site adapters, each with its own slug patterns and stream quirks — evenings per site, some ruder than others.*
 - **No sketchy automation** — No auto-tipping, no PM spam, no age-verification or geoblock bypass, no private-show peeking, no link hijacking. Affiliate support (below) is a disclosed plain link you may ignore.
 
@@ -564,7 +564,7 @@ You scrolled past **96 features**, 10 sites, a self-healing MULTICAM VIEWER, �
 
 If you already run two or three scripts to cover pieces of this list, you know exactly which ones this replaces. If you run none, this is a pleasant way to find out what you were missing.
 
-**⬇ INSTALL MANYCAM MAYHEM — FREE** · by **STROKENET** · 18+ only
+**⬇ Install ManyCam Mayhem — free** · by **STROKENET** · 18+ only
 
 ## Support development
 
