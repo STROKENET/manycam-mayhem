@@ -1,6 +1,6 @@
 # 💦 ManyCam Mayhem 💦 — by STROKENET
 
-> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, 96 toggleable features.**
+> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, toggleable features.**
 >
 > **The 96, by category:**
 > - **Stream intelligence (9)** — auto-revive, dead-air + idle recycling, highlight alerts, latency badges, bandwidth governor, auto-quality, duplicate + co-stream detection.
@@ -15,7 +15,7 @@
 > - **Room page (6)** — chat spam shield, tip-menu parser, goal ring, bio cleanup, private price, room health.
 > - **Session & multicam viewer extras (4)** — session timer, bandwidth meter, snap presets, empty-state starter.
 
-Most scripts pick one job. This one looked at the whole evening and took notes: self-healing **MULTICAM VIEWER**, **💦 IT'S GOING DOWN!** highlight notifications, recorder, DVR rewind, collections, discovery, chat tools, Pretty Mode, sidebar dock — **96 toggleable features** on **10 camsites**, userscript and extension. Free, no paid tier.
+Most scripts pick one job. This one looked at the whole evening and took notes: self-healing **MULTICAM VIEWER**, **💦 IT'S GOING DOWN!** highlight notifications, recorder, DVR rewind, collections, discovery, chat tools, Pretty Mode, sidebar dock — **toggleable features** on **10 camsites**, userscript and extension. Free, no paid tier.
 
 **Verbose glossary (every tool explained):** https://github.com/STROKENET/manycam-mayhem/blob/main/GLOSSARY.md
 

@@ -2,7 +2,7 @@
 
 <img src="images/logo.png" alt="ManyCam Mayhem logo" width="25%">
 
-> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, 96 toggleable features.**
+> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, toggleable features.**
 >
 > **The 96, by category:**
 > - **Stream intelligence (9)** — auto-revive, dead-air + idle recycling, highlight alerts, latency badges, bandwidth governor, auto-quality, duplicate + co-stream detection.
@@ -19,7 +19,7 @@
 
 ## Yes, it's a lot. That's rather the point.
 
-Most scripts pick one job. This one looked at the whole evening and took notes: a self-healing **MULTICAM VIEWER**, **💦 IT'S GOING DOWN!** highlight notifications, recorder, DVR rewind, collections, discovery, chat tools, Pretty Mode, and a sidebar dock that covers no streams — **96 toggleable features**, **10 camsites**, userscript **and** extension. Free, no paid tier, no account.
+Most scripts pick one job. This one looked at the whole evening and took notes: a self-healing **MULTICAM VIEWER**, **💦 IT'S GOING DOWN!** highlight notifications, recorder, DVR rewind, collections, discovery, chat tools, Pretty Mode, and a sidebar dock that covers no streams — **toggleable features**, **10 camsites**, userscript **and** extension. Free, no paid tier, no account.
 
 None of this is magic, and other scripts aren't bad at their one job. Running five at once is the problem: they fight over the page and the grid still dies buffering. Here, keeping streams alive is somebody's job.
 

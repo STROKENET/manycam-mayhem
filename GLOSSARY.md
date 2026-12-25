@@ -5,7 +5,7 @@ Verbose reference for every tool. Succinct front page: [README](README.md).
 ![ManyCam Mayhem logo](images/logo.png)
 
 
-> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, 96 toggleable features.**
+> **Chaturbate + top camsites for power users. Multicam viewer, highlight notifications, recorder, DVR rewind, toggleable features.**
 >
 > **The 96, by category:**
 > - **Stream intelligence (9)** — auto-revive, dead-air + idle recycling, highlight alerts, latency badges, bandwidth governor, auto-quality, duplicate + co-stream detection.
@@ -24,7 +24,7 @@ Verbose reference for every tool. Succinct front page: [README](README.md).
 
 **Most scripts here pick one job. This one looked at the whole evening and took notes.**
 
-You are here to watch cams and jack off more efficiently. ManyCam Mayhem is what happens when you stop bolting on one trick at a time and just build the control room: every performer you care about in one self-healing **MULTICAM VIEWER**, a **💦 IT'S GOING DOWN!** notification the moment a room actually gets good, recording, rewind, collections, discovery, chat tools, a full Pretty Mode reskin, a sidebar dock that doesn't cover a single stream — and **96 toggleable features** on top. On **10 camsites**. As a **userscript AND a browser extension**. **Free. No paid tier. No account. 30 seconds to install.**
+You are here to watch cams and jack off more efficiently. ManyCam Mayhem is what happens when you stop bolting on one trick at a time and just build the control room: every performer you care about in one self-healing **MULTICAM VIEWER**, a **💦 IT'S GOING DOWN!** notification the moment a room actually gets good, recording, rewind, collections, discovery, chat tools, a full Pretty Mode reskin, a sidebar dock that doesn't cover a single stream — and **toggleable features** on top. On **10 camsites**. As a **userscript AND a browser extension**. **Free. No paid tier. No account. 30 seconds to install.**
 
 None of this is magic, and the other scripts aren't bad at their one job — a grid here, a recorder there, a dark theme somewhere else. The problem is running five of them at once: they fight over the page, none of them know the others exist, and the grid still buffers itself to death in two minutes because keeping streams alive was nobody's job. Here it is somebody's job. One install, one settings panel, everything aware of everything else. That's the pitch. It's not subtle, but it is specific — the table below is the whole argument.
 
@@ -124,7 +124,7 @@ Honest caveats, because we'd rather you hear them from us: Chaturbate is the dee
 - **Top-10 camsites** — Chaturbate first and deepest (direct HLS, watchdog, highlights, hover preview, bio/tip-goal parsing), plus Stripchat, BongaCams, CamSoda, MyFreeCams, LiveJasmin, xHamsterLive, Streamate, Flirt4Free, and ImLive. Queues/collections/notes are namespaced per site. Signed/WebRTC/DRM streams on other sites may honestly report “stream not found” instead of faking it. ⏱ *Nine extra site adapters, each with its own slug patterns and stream quirks — evenings per site, some ruder than others.*
 - **No sketchy automation** — No auto-tipping, no PM spam, no age-verification or geoblock bypass, no private-show peeking, no link hijacking. Affiliate support (below) is a disclosed plain link you may ignore.
 
-## All 96 toggleable features
+## All toggleable features
 
 Every feature below is a real toggle in the searchable **✨ Features** panel, grouped exactly as in the panel. Only 6 safe features default ON; 32 are badged ⚠ obtrusive and default OFF until you opt in. If you do not want a behavior, leave it off — off means its timers/scrapers do not run.
 
